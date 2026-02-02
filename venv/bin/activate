@@ -35,7 +35,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV=/Users/jordanurbaezlu/Repositories/SpaceshipPVP/venv
+VIRTUAL_ENV=/Users/jordanurbaezlu/CursorRepos/SpaceshipPVP/venv
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"
